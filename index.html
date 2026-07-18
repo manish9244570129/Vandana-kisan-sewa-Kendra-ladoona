@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patidar Petrol Pump</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f4f4;
+}
+
+header{
+background:#005baa;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.hero{
+background:#ff9900;
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+margin-top:10px;
+font-size:18px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:white;
+color:#005baa;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+
+.about,.services,.{
+padding:40px 20px;
+text-align:center;
+}
+
+.services{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+.card{
+    background:white;
+    color:black;
+    padding:20px;
+    border-radius:10px;
+    width:90%;
+    max-width:400px;
+    margin:auto;
+    height:auto;
+    min-height:320px;
+}
+
+.card p{
+    color:#000;
+    font-size:18px;
+    margin:10px 0;
+}
+
+.card h3{
+    color:#005baa;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>vandana kisan sewa kendra </h1>
+<p>Indian Oil Inspired Fuel Station</p>
+</header>
+
+<section class="hero">
+<h1>Welcome to vandana kisan sewa kendra</h1>
+<p>Pure Fuel | Trusted Service | 24×7 Available</p>
+<section class="contact" id="contact">
+
+<h2>Contact Us</h2>
+
+<div class="card">
+
+<h3>Pump Owner</h3>
+
+<p><strong>Name:</strong> Dinesh Patidar</p>
+
+<p><strong>Mobile:</strong> +7024962419</p>
+
+<p><strong>Email:</strong> nilmanish018@gmial.com</p>
+
+<p><strong>Address:</strong> vandana kisan sewa kendra, Madhya Pradesh</p>
+
+<a href="tel:+7024962419" class="btn">📞 Call Now</a>
+
+<br><br>
+
+<a href="https://wa.me7024962419class="btn">💬 WhatsApp</a>
+
+</div>
+
+</section>
+</section>
+
+<section class="about">
+<h2>About Us</h2>
+<p>Welcome to Patidar Petrol Pump. We provide quality Petrol, Diesel, Free Air, Drinking Water and Digital Payment facilities.</p>
+</section>
+
+<section class="services">
+<div class="card">
+<h3>⛽ Petrol</h3>
+<p>High Quality Petrol</p>
+</div>
+
+<div class="card">
+  <div class="card" onclick="showRate('petrol')">
+    <h3>⛽ Petrol</h3>
+</div>
+
+<div class="card" onclick="showRate('diesel')">
+    <h3>🛢 Diesel</h3>
+</div>
+
+<div id="rateBox" style="margin-top:20px;padding:20px;background:#fff;border-radius:10px;text-align:center;">
+    Click on Petrol or Diesel to see today's price.
+</div>
+
+<script>
+function showRate(fuel){
+
+let box=document.getElementById("rateBox");
+
+if(fuel=="petrol"){
+box.innerHTML="<h2>Petrol Price</h2><h3>₹115.36 / Litre</h3>";
+}
+
+if(fuel=="diesel"){
+box.innerHTML="<h2>Diesel Price</h2><h3>₹100.40/ Litre</h3>";
+}
+
+}
+</script>
+<h3>🛢 Diesel</h3>
+<p>Premium Diesel</p>
+</div>
+
+<div class="card">
+<h3>💳 UPI Payment</h3>
+<p>PhonePe, GPay, Paytm</p>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact</h2>
+<p><b>Address:</b> vandana kishan sewa kendra, ladoona</p>
+<p><b>Phone:</b> +91 70242 66029</p>
+</section>
+
+<footer>
+<p>© 2026 Patidar Petrol Pump | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
